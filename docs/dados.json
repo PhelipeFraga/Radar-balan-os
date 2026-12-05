@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T23:44-03:00",
+ "atualizado": "2026-12-05T01:37-03:00",
  "instituicoes": [
   {
    "id": 20958,
@@ -5272,18 +5272,6 @@
      "ano": 2024,
      "data": "2024-11-04",
      "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1297872&numSequencia=822598&numVersao=1",
-       "entregue": "2024-11-04"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1297871&numSequencia=822597&numVersao=1",
-       "entregue": "2024-11-04"
-      }
-     ],
      "status": "saiu",
      "saiu_em": "2024-11-04",
      "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=142517&CodigoTipoInstituicao=1"
