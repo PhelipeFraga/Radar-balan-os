@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T19:23-03:00",
+ "atualizado": "2026-12-08T05:26-03:00",
  "instituicoes": [
   {
    "id": 20958,
@@ -62,18 +62,6 @@
      "ano": 2024,
      "data": "2024-11-07",
      "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1299571&numSequencia=824297&numVersao=1",
-       "entregue": "2024-11-07"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1299570&numSequencia=824296&numVersao=1",
-       "entregue": "2024-11-07"
-      }
-     ],
      "status": "saiu",
      "saiu_em": "2024-11-07",
      "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=142665&CodigoTipoInstituicao=1"
@@ -616,13 +604,6 @@
      "ano": 2024,
      "data": "2024-11-07",
      "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1300003&numSequencia=824729&numVersao=1",
-       "entregue": "2024-11-07"
-      }
-     ],
      "status": "saiu",
      "saiu_em": "2024-11-07",
      "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=142685&CodigoTipoInstituicao=1"
@@ -1244,18 +1225,6 @@
      "ano": 2024,
      "data": "2024-11-07",
      "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1300061&numSequencia=824787&numVersao=1",
-       "entregue": "2024-11-07"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1300059&numSequencia=824785&numVersao=1",
-       "entregue": "2024-11-07"
-      }
-     ],
      "status": "saiu",
      "saiu_em": "2024-11-07",
      "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=142691&CodigoTipoInstituicao=1"
