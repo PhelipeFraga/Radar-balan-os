@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T19:29-03:00",
+ "atualizado": "2027-01-01T00:56-03:00",
  "instituicoes": [
   {
    "id": 20958,
@@ -11,28 +11,6 @@
    "orgao": "CVM",
    "ri": "https://ri.abcbrasil.com.br",
    "eventos": [
-    {
-     "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-08",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056474&numSequencia=581204&numVersao=1",
-       "entregue": "2023-02-08"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056472&numSequencia=581202&numVersao=1",
-       "entregue": "2023-02-08"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-08"
-    },
     {
      "tipo": "DFP",
      "periodo": "4T23",
@@ -75,8 +53,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-11",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144701&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-11"
     },
     {
      "tipo": "ITR",
@@ -332,15 +309,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "status": "previsto"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -376,8 +344,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-03-31",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145999&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-04-04"
     },
     {
      "tipo": "ITR",
@@ -533,28 +500,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-09",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1057684&numSequencia=582414&numVersao=1",
-       "entregue": "2023-02-09"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059656&numSequencia=584386&numVersao=2",
-       "entregue": "2023-02-13"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-09"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -595,8 +540,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-13",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144756&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-13"
     },
     {
      "tipo": "ITR",
@@ -786,33 +730,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-13",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059576&numSequencia=584306&numVersao=1",
-       "entregue": "2023-02-13"
-      },
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059580&numSequencia=584310&numVersao=1",
-       "entregue": "2023-02-13"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059769&numSequencia=584499&numVersao=2",
-       "entregue": "2023-02-13"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-13"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -858,8 +775,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-10",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144668&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-10"
     },
     {
      "tipo": "ITR",
@@ -1115,28 +1031,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-14",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1060589&numSequencia=585319&numVersao=1",
-       "entregue": "2023-02-14"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1060583&numSequencia=585313&numVersao=1",
-       "entregue": "2023-02-14"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-14"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -1177,8 +1071,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-17",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144825&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-17"
     },
     {
      "tipo": "ITR",
@@ -1434,28 +1327,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-07",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056512&numSequencia=581242&numVersao=1",
-       "entregue": "2023-02-08"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056502&numSequencia=581232&numVersao=1",
-       "entregue": "2023-02-08"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-08"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -1496,8 +1367,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-12",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144730&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-12"
     },
     {
      "tipo": "ITR",
@@ -1733,23 +1603,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1067023&numSequencia=591753&numVersao=2",
-       "entregue": "2023-03-01"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-03-01"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -1780,8 +1633,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-03-27",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145867&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-03-27"
     },
     {
      "tipo": "ITR",
@@ -1912,15 +1764,6 @@
    "orgao": "CVM",
    "ri": null,
    "eventos": [
-    {
-     "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "status": "previsto"
-    },
     {
      "tipo": "DFP",
      "periodo": "4T23",
@@ -2116,23 +1959,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1077162&numSequencia=601892&numVersao=3",
-       "entregue": "2023-03-24"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-03-24"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -2163,8 +1989,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-03-28",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145961&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-03-29"
     },
     {
      "tipo": "ITR",
@@ -2357,33 +2182,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-13",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059864&numSequencia=584594&numVersao=1",
-       "entregue": "2023-02-13"
-      },
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1060630&numSequencia=585360&numVersao=2",
-       "entregue": "2023-02-14"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1059865&numSequencia=584595&numVersao=1",
-       "entregue": "2023-02-13"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-13"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -2434,8 +2232,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-19",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144874&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-19"
     },
     {
      "tipo": "ITR",
@@ -2726,23 +2523,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1066872&numSequencia=591602&numVersao=2",
-       "entregue": "2023-03-01"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-03-01"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -2773,8 +2553,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-14",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144792&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-14"
     },
     {
      "tipo": "ITR",
@@ -2967,23 +2746,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1087437&numSequencia=612166&numVersao=1",
-       "entregue": "2023-04-18"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-04-18"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -3014,8 +2776,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-21",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144934&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-21"
     },
     {
      "tipo": "ITR",
@@ -3236,28 +2997,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-28",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1066099&numSequencia=590829&numVersao=1",
-       "entregue": "2023-02-28"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1087474&numSequencia=612203&numVersao=1",
-       "entregue": "2023-04-18"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-28"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -3298,8 +3037,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-25",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144983&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-24"
     },
     {
      "tipo": "ITR",
@@ -3535,23 +3273,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-09-29",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1149329&numSequencia=674055&numVersao=4",
-       "entregue": "2023-10-06"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-10-06"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -3582,8 +3303,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-03-07",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145208&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-03-07"
     },
     {
      "tipo": "ITR",
@@ -3776,23 +3496,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-15",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1065160&numSequencia=589890&numVersao=2",
-       "entregue": "2023-02-24"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-24"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -3823,8 +3526,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-12",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144743&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-12"
     },
     {
      "tipo": "ITR",
@@ -4045,33 +3747,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-09",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1057716&numSequencia=582446&numVersao=1",
-       "entregue": "2023-02-09"
-      },
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1057714&numSequencia=582444&numVersao=1",
-       "entregue": "2023-02-09"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1057717&numSequencia=582447&numVersao=1",
-       "entregue": "2023-02-09"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-09"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -4122,8 +3797,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-07",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144634&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-07"
     },
     {
      "tipo": "ITR",
@@ -4409,28 +4083,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-01-26",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1052568&numSequencia=577298&numVersao=1",
-       "entregue": "2023-01-26"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1052578&numSequencia=577308&numVersao=1",
-       "entregue": "2023-01-26"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-01-26"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -4466,8 +4118,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-26",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145036&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-26"
     },
     {
      "tipo": "ITR",
@@ -4652,28 +4303,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-08",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056925&numSequencia=581655&numVersao=1",
-       "entregue": "2023-02-08"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1057009&numSequencia=581739&numVersao=1",
-       "entregue": "2023-02-08"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-08"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -4709,8 +4338,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-12",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144747&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-12"
     },
     {
      "tipo": "ITR",
@@ -4934,28 +4562,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-07",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Análise gerencial",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056550&numSequencia=581280&numVersao=2",
-       "entregue": "2023-02-08"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056278&numSequencia=581008&numVersao=1",
-       "entregue": "2023-02-07"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-07"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -4996,8 +4602,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-05",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144592&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-05"
     },
     {
      "tipo": "ITR",
@@ -5253,23 +4858,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1074077&numSequencia=598807&numVersao=2",
-       "entregue": "2023-03-17"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-03-17"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -5300,8 +4888,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-05",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144575&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-05"
     },
     {
      "tipo": "ITR",
@@ -5433,23 +5020,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-08",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1074067&numSequencia=598797&numVersao=2",
-       "entregue": "2023-03-17"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-03-17"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -5480,8 +5050,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-05",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144574&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-12"
     },
     {
      "tipo": "ITR",
@@ -5764,28 +5333,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-02-16",
-     "fonte": "confirmada",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1062038&numSequencia=586768&numVersao=1",
-       "entregue": "2023-02-16"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1064037&numSequencia=588767&numVersao=1",
-       "entregue": "2023-02-22"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-16"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -5826,8 +5373,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-27",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=145120&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-27"
     },
     {
      "tipo": "ITR",
@@ -6053,28 +5599,6 @@
    "eventos": [
     {
      "tipo": "DFP",
-     "periodo": "4T22",
-     "tri": "4T",
-     "ano": 2022,
-     "data": "2023-03-31",
-     "fonte": "prazo",
-     "docs": [
-      {
-       "nome": "Release de resultados",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054437&numSequencia=579167&numVersao=1",
-       "entregue": "2023-02-02"
-      },
-      {
-       "nome": "Demonstrações financeiras",
-       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054433&numSequencia=579163&numVersao=1",
-       "entregue": "2023-02-02"
-      }
-     ],
-     "status": "saiu",
-     "saiu_em": "2023-02-02"
-    },
-    {
-     "tipo": "DFP",
      "periodo": "4T23",
      "tri": "4T",
      "ano": 2023,
@@ -6115,8 +5639,7 @@
       }
      ],
      "status": "saiu",
-     "saiu_em": "2025-02-05",
-     "pdf": "https://www.rad.cvm.gov.br/ENET/frmGerenciaPaginaFRE.aspx?NumeroSequencialDocumento=144577&CodigoTipoInstituicao=1"
+     "saiu_em": "2025-02-05"
     },
     {
      "tipo": "ITR",
